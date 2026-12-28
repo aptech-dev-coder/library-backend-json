@@ -1,0 +1,44 @@
+{
+  "books": [
+    {
+      "name": "shahid ki trading",
+      "price": 1600,
+      "quantity": 100,
+      "author": "shahid awan",
+      "image": "https://images.ctfassets.net/q33z48p65a6w/5LF31HwIEE6OMLnMlNMzaT/840f737d8be1d25fe1ae48ab21dc8d4b/maxim-hopman-fiXLQXAhCfk-unsplash.jpg?fl=progressive&fm=jpg&q=80&w=900",
+      "id": "xW6LUtVEuI4"
+    },
+    {
+      "name": " Controversially Yours",
+      "price": 1600,
+      "quantity": 1,
+      "author": "shoaib akhtar",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLjWkFwV1QtxihkidZ-r86MpK4wCdIzjYRJSdtJQ61mg&s=10",
+      "id": "p1946-NkoSE"
+    }
+  ],
+  "users": [
+    {
+      "username": "ali",
+      "email": "ali@gmail.com",
+      "password": "12345678",
+      "role": "admin",
+      "id": "85oSlkWsnzE"
+    },
+    {
+      "username": "ali",
+      "email": "ali12@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "id": "kP1W1p_T-70"
+    },
+    {
+      "username": "uzair",
+      "email": "uzair@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "id": "9VTZpBbRAAg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
